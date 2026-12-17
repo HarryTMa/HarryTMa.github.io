@@ -349,6 +349,43 @@ html[data-lang='cn'] .lang-en { display: none; }
 }
 
 /* --------------------------------------------------------------------------
+   Academic Service
+   -------------------------------------------------------------------------- */
+#service .service-title {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin: 0 0 32px;
+  padding: 2px 0 2px 18px;
+  border-left: 3px solid var(--accent);
+}
+
+#service .service-item + .service-item {
+  margin-top: 30px;
+}
+
+#service .service-role {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+#service .service-list {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--text);
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
    Publications
    -------------------------------------------------------------------------- */
 .pubs {
@@ -511,5 +548,9 @@ html[data-lang='cn'] .lang-en { display: none; }
   .row-year,
   .pub-year {
     min-width: 0;
+  }
+
+  #service .service-title {
+    font-size: 1.75rem;
   }
 }
